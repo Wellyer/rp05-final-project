@@ -3,7 +3,7 @@
 MIN_MEMBERS = 3
 MAX_MEMBERS = 5
 SIGNUP_CLOSES_HOURS_BEFORE = 48
-GRACE_HOURS = 0
+GRACE_HOURS = 24  # Fix: Changed from 0 to 24 based on the business rules
 
 
 def can_register(members: int, has_designer: bool, hours_before_start: int) -> bool:
