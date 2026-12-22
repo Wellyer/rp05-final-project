@@ -1,14 +1,29 @@
 # Hackathon Team Sign-up
 
-A Python program that validates hackathon team sizes, designer requirements, and grace periods for dropped members.
+## About
 
-How to use it:
-Run the automated tests in your terminal using `pytest test_rules.py` to verify the team registration limits and special rules.
+A Python program that checks team registration eligibility and team drop-out status for students joining the school hackathon.
 
-How to add a change:
-Create a new branch from `main`, make your modifications in the code, commit the changes with a clear message, and open a Pull Request (PR) for review before merging.
+## How to use it
 
-Team:
-- Wesam Alqarni: Product Owner & Software Developer
-- Yazan Alnasser: QA Tester
-- Nahar Alkhaldi: QA Engineer
+1. Open the project folder in your terminal.
+
+2. Run `pytest test_rules.py` to test the hackathon rules.
+
+3. Check the output to confirm that all test cases pass.
+
+## How to add a change
+
+1. Create a new branch from `main` using your name.
+
+2. Make your change, commit it with a clear message, and open a pull request using the template.
+
+3. Wait for a teammate to review and approve your pull request before merging it into `main`.
+
+## Team
+
+- Wesam Alqarni — Product Owner & Software Developer
+
+- Yazan Alnasser — QA Tester
+
+- Nahar Alkhaldi — QA Engineer
